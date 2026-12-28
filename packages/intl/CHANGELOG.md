@@ -3,6 +3,21 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.2.4](https://github.com/formatjs/formatjs/compare/@formatjs/intl@6.2.3...@formatjs/intl@6.2.4) (2026-12-28)
+
+
+### Bug Fixes
+
+* **@formatjs/intl:** pass dayPeriod to Intl.DateTimeFormat ([#8650](https://github.com/formatjs/formatjs/issues/8650)) ([1ad9d59](https://github.com/formatjs/formatjs/commit/1ad9d59c0b74e5657bd74f6856a1633c3bdb5e6d))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @formatjs/icu-messageformat-parser bumped to 3.5.24
+    * intl-messageformat bumped to 13.1.0
+
 ## [6.2.3](https://github.com/formatjs/formatjs/compare/@formatjs/intl@6.2.2...@formatjs/intl@6.2.3) (2026-12-19)
 
 
